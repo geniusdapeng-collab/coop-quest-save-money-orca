@@ -1,0 +1,35 @@
+# 素材与许可记录
+
+## 生成图像
+
+以下图像均在本会话中通过图像生成能力生成，并进行了裁切与压缩：
+
+- `public/products/upgrade.webp`：升级套餐商业摄影图。
+- `public/products/stand.webp`：手机支架生活方式图。
+- `public/products/concert.webp`：演出票与现场氛围图。
+- `public/products/storage.webp`：收纳空间图。
+- `public/products/coat.webp`：冬季外套时尚图。
+- `public/products/cup.webp`：保温杯生活方式图。
+- `public/products/splash-dragon.webp`：西方喷火恶龙与紧抱钱袋的小鸡；小鸡带少量焦羽和擦伤，开屏使用大战后守护钱袋的非血腥表现。
+- `public/products/food-noodles.webp`、`food-curry.webp`、`food-burger.webp`、`food-bbq.webp`、`food-hotpot.webp`、`food-taro.webp`：用于 15 次“一口升级”的具象食物商业摄影图。
+
+## 音频素材
+
+- `public/audio/bgm-happy.mp3`、`bgm-sad.mp3`、`bgm-victory.mp3`：本项目生成的程序化合成循环音乐，分别用于欢快消费、凄凉断崖和胜利结算。
+- `public/audio/tts/*.mp3`：通过开源项目 `edge-tts` 调用可用神经音色预生成的角色语音，并按角色调整语速、音高与音量。当前 93 段台词通过显式 `voiceKey` 绑定购买成功、固定支出、跳过、Battle 与清算，不以关键词猜测场景。当前为原型演示素材；正式商业使用前应按目标发行范围重新确认所选语音服务与输出音频的授权条款。
+- `public/audio/cues/products/*.mp3`：本项目生成的 64 套商品专属声音设计，以气泡、音调、和弦、节奏与少量塑形噪声区分食物、饮品、衣物、居家、出行、娱乐、学习与护理；不同商品不复用同一音频文件。同一外套的冷静回访共用同一套 cue。
+- `public/audio/cues/roar.mp3`：本项目合成的恶龙低吼。进入断崖时先停止上一段角色语音并播放低吼，再进入 `mother-crash-v3.mp3` 的刻薄清算台词。
+- `scripts/export-audio-manifest.mjs`、`scripts/generate-audio-assets.py`：从当前 TypeScript 商品与台词数据重建音频清单和 MP3 的可复现脚本；语音生成依赖见 `scripts/requirements-audio.txt`。
+
+图像未使用第三方品牌标识；生成结果边缘的生成标识已通过裁切移除。上述图像不是实际广告主提供的商品图。
+
+## 书法字体
+
+- 原始字体：Ma Shan Zheng（马善政毛笔楷书风格资源）。
+- 来源包：`@fontsource/ma-shan-zheng@5.3.1`，其上游项目为 `googlefonts/mashanzheng`。
+- 许可：SIL Open Font License 1.1；原始许可证随项目保存在 `public/fonts/OFL-MaShanZheng.txt`。
+- 本项目的 `CoopBrush-Title.woff2` 为仅包含游戏完整名称所需字符的子集，内部名称改为 `Coop Brush Title`，用于避免与原始字体混淆。
+
+## 推广详情演示
+
+消费选项中的“推广／查看详情”进入内置模拟商品详情页，可继续模拟下单；店铺、价格、库存、优惠与订单均为演示内容，不发生真实支付。当前不代表与任何平台或商家存在商业合作，也不代表平台对游戏内容的认可。正式投放时可再接入经审核的广告主商品页。
